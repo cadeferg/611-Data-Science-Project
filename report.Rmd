@@ -17,6 +17,7 @@ I used several avenues to explore interesting or unusual patterns in the dataset
 
 #### Exploratory Data Analysis
 First, I created some descriptive figures in my exploratory data analysis phase.
+
 ```{r edagrid, echo=FALSE, fig.cap="Readmission rates by discharge destination, age, race, and gender.", out.width="80%", fig.align="center"}
 knitr::include_graphics("figures/eda_grid.png")
 ```
@@ -31,7 +32,7 @@ Finally, Asian and Hispanic males showed significantly more readmissions than th
 knitr::include_graphics("figures/distribution_grid.png")
 ```
 
-The distribution figures offer more insight into these surprising results. Caucasian patients make up the majority of the dataset at ~75% of patients, with patients in the "Unknown," "Hispanic," "Other," and "Asian" race groups are severely underrepresented and making up only ~7% of the dataset. Additionally, noticeably more female patients than male patients above the age of 75 are present.
+The distribution figures offer more insight into these surprising results. Caucasian patients make up the majority of the dataset at ~75% of patients, while patients in the "Unknown," "Hispanic," "Other," and "Asian" race groups are severely underrepresented and make up only ~7% of the dataset. Additionally, noticeably more female patients than male patients above the age of 75 are present.
 
 #### Machine learning methods
 I also wanted to apply some machine learning methods to this dataset to take advantage of the pre-labeled dataset. Initially, the readmission column took on three values: readmission within 30 days, readmission after 30 days, and no readmission. I created a binarized version of this label to look only at readmissions within 30 days, combining the no readmission and readmission after 30 days cases.
@@ -43,6 +44,7 @@ knitr::include_graphics("figures/odds_ratios.png")
 ```
 
 I also implemented a random forest model and trained it in Python. This time, I fine tuned the model's hyperparameters using 5-fold GridSearchCV for six combinations of min_sample_leaf and max_features, scored with AUC. The model was evaluated in R, and its performance for prediction 30-day readmissions was compared to the logistic regression's using ROC curve.
+
 ```{r roc, echo=FALSE, fig.cap="ROC curves for logistic regression and random forest models", out.width="80%", fig.align="center"}
 knitr::include_graphics("figures/roc_curves.png")
 ```
