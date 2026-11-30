@@ -13,7 +13,7 @@ This project explores the "Diabetes 130-US Hospitals for Years 1999-2008" datase
 
 Everything in this project runs inside a Docker container, a self-contained Linux environment with R, RStudio, Python, and every package the analysis needs already installed.
 
-Note that this guide is designed for Mac users and has only been tested on a Macbook Pro M5. Steps for starting the container may require slight modification on Windows devices.
+***Note:*** This guide is designed for Mac users and has only been tested on a Macbook Pro M5. Steps for starting the container may require slight modification or editing of the start script if running on a Windows device.
 
 This project utilizes a Makefile for reproducability of results. Any target in the Makefile can be generated using 
 
