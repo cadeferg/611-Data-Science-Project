@@ -18,13 +18,13 @@ Everything in this project runs inside a Docker container, a self-contained Linu
 This project utilizes a Makefile for reproducability of results. Any target in the Makefile can be generated using 
 
 ```bash
-make <targetname>
+make <target-name>
 ```
 
 ### What you need
 
 - Docker
-  - Install Docker Desktop and make sure it's running before you start.
+  - Install Docker Desktop and *make sure it's running before you start*.
 - Git, to download the repository.
 - A few GB of free disk space and memory.
 
