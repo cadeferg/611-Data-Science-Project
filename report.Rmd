@@ -9,6 +9,17 @@ output: html_document
 knitr::opts_chunk$set(echo = TRUE)
 ```
 
+```{css, echo=FALSE}
+p.caption {
+  font-size: 0.85em;
+  font-style: italic;
+  color: #555555;
+  text-align: center;
+  margin-top: 4px;
+  margin-bottom: 20px;
+}
+```
+
 ## Dataset
 This project explores the "Diabetes 130-US Hospitals for Years 1999-2008" dataset from UC Irvine’s Machine Learning Repository. The dataset includes clinical data obtained from the Health Facts database, a large clinical database which collects patient and encounter information from voluntarily participating institutions which utilize the Cerner Electronic Health Record System. This dataset consists only of inpatient diabetic encounters with a length of stay between one and fourteen days and during which lab tests were performed and medication was administered.
 
